@@ -4,8 +4,8 @@
   "version": "1.2.0",
   "versionCode": 4,
   "file": "fluento-1.2.0.apk",
-  "size": 75994477,
-  "sha256": "795e71480acb6e88dc1dd887997eeae5e3cfc84f683fec9848da27abe1353ae6",
-  "builtAt": "2026-12-28T11:55:24Z",
-  "commit": "e5c25d1cd51dffc97fb31aa1b68e75ce9ce84cd4"
+  "size": 75995679,
+  "sha256": "a7728eddcbcf58c66678e2d59a15bc066841631c3adfb166b23c0345d8a68056",
+  "builtAt": "2026-12-28T12:41:05Z",
+  "commit": "e9ef2247f1cb730602fe0c75d425127c1163abe9"
 }
