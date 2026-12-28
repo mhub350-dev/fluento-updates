@@ -1,0 +1,11 @@
+{
+  "name": "Fluento",
+  "package": "com.fluento.app",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "file": "fluento-1.0.0.apk",
+  "size": 62833617,
+  "sha256": "80bd49c25075376c4cf4140b509cf8214b2211c920edc1d885e3aacdfd30892c",
+  "builtAt": "2026-12-28T08:51:39Z",
+  "commit": "ea468a9f8a561f238237994dea8ebadf2fc4dd1d"
+}
